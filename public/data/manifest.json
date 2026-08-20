@@ -1,0 +1,220 @@
+{
+  "contentVersion": "1.0.0",
+  "generatedFrom": "30 volumes da coleção Inglês Essencial",
+  "volumes": [
+    {
+      "volume": 1,
+      "file": "/data/volume-01.json",
+      "start": 1,
+      "end": 100,
+      "count": 100
+    },
+    {
+      "volume": 2,
+      "file": "/data/volume-02.json",
+      "start": 101,
+      "end": 200,
+      "count": 100
+    },
+    {
+      "volume": 3,
+      "file": "/data/volume-03.json",
+      "start": 201,
+      "end": 300,
+      "count": 100
+    },
+    {
+      "volume": 4,
+      "file": "/data/volume-04.json",
+      "start": 301,
+      "end": 400,
+      "count": 100
+    },
+    {
+      "volume": 5,
+      "file": "/data/volume-05.json",
+      "start": 401,
+      "end": 500,
+      "count": 100
+    },
+    {
+      "volume": 6,
+      "file": "/data/volume-06.json",
+      "start": 501,
+      "end": 600,
+      "count": 100
+    },
+    {
+      "volume": 7,
+      "file": "/data/volume-07.json",
+      "start": 601,
+      "end": 700,
+      "count": 100
+    },
+    {
+      "volume": 8,
+      "file": "/data/volume-08.json",
+      "start": 701,
+      "end": 800,
+      "count": 100
+    },
+    {
+      "volume": 9,
+      "file": "/data/volume-09.json",
+      "start": 801,
+      "end": 900,
+      "count": 100
+    },
+    {
+      "volume": 10,
+      "file": "/data/volume-10.json",
+      "start": 901,
+      "end": 1000,
+      "count": 100
+    },
+    {
+      "volume": 11,
+      "file": "/data/volume-11.json",
+      "start": 1001,
+      "end": 1100,
+      "count": 100
+    },
+    {
+      "volume": 12,
+      "file": "/data/volume-12.json",
+      "start": 1101,
+      "end": 1200,
+      "count": 100
+    },
+    {
+      "volume": 13,
+      "file": "/data/volume-13.json",
+      "start": 1201,
+      "end": 1300,
+      "count": 100
+    },
+    {
+      "volume": 14,
+      "file": "/data/volume-14.json",
+      "start": 1301,
+      "end": 1400,
+      "count": 100
+    },
+    {
+      "volume": 15,
+      "file": "/data/volume-15.json",
+      "start": 1401,
+      "end": 1500,
+      "count": 100
+    },
+    {
+      "volume": 16,
+      "file": "/data/volume-16.json",
+      "start": 1501,
+      "end": 1600,
+      "count": 100
+    },
+    {
+      "volume": 17,
+      "file": "/data/volume-17.json",
+      "start": 1601,
+      "end": 1700,
+      "count": 100
+    },
+    {
+      "volume": 18,
+      "file": "/data/volume-18.json",
+      "start": 1701,
+      "end": 1800,
+      "count": 100
+    },
+    {
+      "volume": 19,
+      "file": "/data/volume-19.json",
+      "start": 1801,
+      "end": 1900,
+      "count": 100
+    },
+    {
+      "volume": 20,
+      "file": "/data/volume-20.json",
+      "start": 1901,
+      "end": 2000,
+      "count": 100
+    },
+    {
+      "volume": 21,
+      "file": "/data/volume-21.json",
+      "start": 2001,
+      "end": 2100,
+      "count": 100
+    },
+    {
+      "volume": 22,
+      "file": "/data/volume-22.json",
+      "start": 2101,
+      "end": 2200,
+      "count": 100
+    },
+    {
+      "volume": 23,
+      "file": "/data/volume-23.json",
+      "start": 2201,
+      "end": 2300,
+      "count": 100
+    },
+    {
+      "volume": 24,
+      "file": "/data/volume-24.json",
+      "start": 2301,
+      "end": 2400,
+      "count": 100
+    },
+    {
+      "volume": 25,
+      "file": "/data/volume-25.json",
+      "start": 2401,
+      "end": 2500,
+      "count": 100
+    },
+    {
+      "volume": 26,
+      "file": "/data/volume-26.json",
+      "start": 2501,
+      "end": 2600,
+      "count": 100
+    },
+    {
+      "volume": 27,
+      "file": "/data/volume-27.json",
+      "start": 2601,
+      "end": 2700,
+      "count": 100
+    },
+    {
+      "volume": 28,
+      "file": "/data/volume-28.json",
+      "start": 2701,
+      "end": 2800,
+      "count": 100
+    },
+    {
+      "volume": 29,
+      "file": "/data/volume-29.json",
+      "start": 2801,
+      "end": 2900,
+      "count": 100
+    },
+    {
+      "volume": 30,
+      "file": "/data/volume-30.json",
+      "start": 2901,
+      "end": 3000,
+      "count": 100
+    }
+  ],
+  "totalWords": 3000,
+  "missingIds": [],
+  "duplicateIds": [],
+  "isComplete": true
+}
